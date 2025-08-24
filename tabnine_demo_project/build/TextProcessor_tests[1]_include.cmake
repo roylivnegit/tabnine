@@ -1,0 +1,5 @@
+if(EXISTS "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/TextProcessor_tests[1]_tests.cmake")
+  include("C:/projects/Tabnine/tabnine/tabnine_demo_project/build/TextProcessor_tests[1]_tests.cmake")
+else()
+  add_test(TextProcessor_tests_NOT_BUILT TextProcessor_tests_NOT_BUILT)
+endif()

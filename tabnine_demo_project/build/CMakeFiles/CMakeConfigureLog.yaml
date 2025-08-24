@@ -1,0 +1,2362 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineSystem.cmake:212 (message)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.19+164abd434 for .NET Framework
+      Build started 8/24/2025 3:49:45 PM.
+      
+      Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdCXX.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdCXX.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate".
+      Done Building Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\4.1.0\\CompilerIdCXX\\CompilerIdCXX.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:02.66
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/4.1.0/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:103 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/Meld/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Dell/.console-ninja/.bin/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Dell/AppData/Roaming/npm/"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Dell/.dotnet/tools/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/Meld/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Dell/.console-ninja/.bin/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Dell/AppData/Roaming/npm/"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Dell/.dotnet/tools/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link"
+      - "C:/Program Files/Meld/lld-link.com"
+      - "C:/Program Files/Meld/lld-link.exe"
+      - "C:/Program Files/Meld/lld-link"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/lld-link.com"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/lld-link.exe"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/lld-link"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/lld-link.com"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/lld-link.exe"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/lld-link"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/Dell/.console-ninja/.bin/lld-link.com"
+      - "C:/Users/Dell/.console-ninja/.bin/lld-link.exe"
+      - "C:/Users/Dell/.console-ninja/.bin/lld-link"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Dell/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Dell/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Dell/AppData/Roaming/npm/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/Dell/.dotnet/tools/lld-link.com"
+      - "C:/Users/Dell/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Dell/.dotnet/tools/lld-link"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/Meld/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Dell/.console-ninja/.bin/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Dell/AppData/Roaming/npm/"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Dell/.dotnet/tools/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/Meld/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Dell/.console-ninja/.bin/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Dell/AppData/Roaming/npm/"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Dell/.dotnet/tools/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files/nodejs/mt.com"
+      - "C:/Program Files/nodejs/mt.exe"
+      - "C:/Program Files/nodejs/mt"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/mt.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/mt.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/mt"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/mt"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/mt.com"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/mt.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/mt"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/mt.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/mt.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/mt"
+      - "C:/Program Files/Meld/mt.com"
+      - "C:/Program Files/Meld/mt.exe"
+      - "C:/Program Files/Meld/mt"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/mt.com"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/mt.exe"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/mt"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/mt.com"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/mt.exe"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/mt"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/mt.com"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/mt.exe"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/mt"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/mt.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/mt.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/mt"
+      - "C:/Program Files/CMake/bin/mt.com"
+      - "C:/Program Files/CMake/bin/mt.exe"
+      - "C:/Program Files/CMake/bin/mt"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/mt.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/mt.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/mt"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/mt.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/mt.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/mt"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/mt.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/mt.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/mt"
+      - "C:/Users/Dell/.console-ninja/.bin/mt.com"
+      - "C:/Users/Dell/.console-ninja/.bin/mt.exe"
+      - "C:/Users/Dell/.console-ninja/.bin/mt"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/Dell/AppData/Roaming/npm/mt.com"
+      - "C:/Users/Dell/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/Dell/AppData/Roaming/npm/mt"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/mt.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/mt.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/mt"
+      - "C:/Users/Dell/.dotnet/tools/mt.com"
+      - "C:/Users/Dell/.dotnet/tools/mt.exe"
+      - "C:/Users/Dell/.dotnet/tools/mt"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/mt.com"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/mt.exe"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/mt"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/mt.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/mt.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:238 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCXXCompiler.cmake:206 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/Meld/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Dell/.console-ninja/.bin/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Dell/AppData/Roaming/npm/"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Dell/.dotnet/tools/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake:574 (enable_language)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC.cmake:547 (__windows_compiler_msvc_enable_rc)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Platform/Windows-MSVC-CXX.cmake:6 (__windows_compiler_msvc)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCXXInformation.cmake:48 (include)"
+      - "CMakeLists.txt:5 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/Meld/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Dell/.console-ninja/.bin/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Dell/AppData/Roaming/npm/"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Dell/.dotnet/tools/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/TextProcessorDemo/bin/"
+      - "C:/Program Files (x86)/TextProcessorDemo/sbin/"
+      - "C:/Program Files (x86)/TextProcessorDemo/"
+    searched_directories:
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files/nodejs/rc.com"
+      - "C:/Program Files/nodejs/rc.exe"
+      - "C:/Program Files/nodejs/rc"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/rc.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/rc.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/rc"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/rc"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/rc.com"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/rc.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/rc"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/rc.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/rc.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/rc"
+      - "C:/Program Files/Meld/rc.com"
+      - "C:/Program Files/Meld/rc.exe"
+      - "C:/Program Files/Meld/rc"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/rc.com"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/rc.exe"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/rc"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/rc.com"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/rc.exe"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/rc"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/rc.com"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/rc.exe"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/rc"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/rc.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/rc.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/rc.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/rc.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/rc"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/rc.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/rc.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/rc"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/rc.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/rc.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/rc"
+      - "C:/Users/Dell/.console-ninja/.bin/rc.com"
+      - "C:/Users/Dell/.console-ninja/.bin/rc.exe"
+      - "C:/Users/Dell/.console-ninja/.bin/rc"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/Dell/AppData/Roaming/npm/rc.com"
+      - "C:/Users/Dell/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/Dell/AppData/Roaming/npm/rc"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/rc.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/rc.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/rc"
+      - "C:/Users/Dell/.dotnet/tools/rc.com"
+      - "C:/Users/Dell/.dotnet/tools/rc.exe"
+      - "C:/Users/Dell/.dotnet/tools/rc"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/rc.com"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/rc.exe"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/rc"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/rc.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/rc.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "C:/Program Files/CMake/bin/rc.com"
+      - "C:/Program Files/CMake/bin/rc.exe"
+      - "C:/Program Files/CMake/bin/rc"
+      - "C:/Program Files/CMake/sbin/rc.com"
+      - "C:/Program Files/CMake/sbin/rc.exe"
+      - "C:/Program Files/CMake/sbin/rc"
+      - "C:/Program Files/CMake/rc.com"
+      - "C:/Program Files/CMake/rc.exe"
+      - "C:/Program Files/CMake/rc"
+      - "C:/Program Files (x86)/TextProcessorDemo/bin/rc.com"
+      - "C:/Program Files (x86)/TextProcessorDemo/bin/rc.exe"
+      - "C:/Program Files (x86)/TextProcessorDemo/bin/rc"
+      - "C:/Program Files (x86)/TextProcessorDemo/sbin/rc.com"
+      - "C:/Program Files (x86)/TextProcessorDemo/sbin/rc.exe"
+      - "C:/Program Files (x86)/TextProcessorDemo/sbin/rc"
+      - "C:/Program Files (x86)/TextProcessorDemo/rc.com"
+      - "C:/Program Files (x86)/TextProcessorDemo/rc.exe"
+      - "C:/Program Files (x86)/TextProcessorDemo/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/TextProcessorDemo"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/TextProcessorDemo"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-j46d6n"
+      binary: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-j46d6n"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /W3 /GR /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-j46d6n'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_a8058.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.19+164abd434 for .NET Framework
+        Build started 8/24/2025 3:49:49 PM.
+        
+        Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j46d6n\\cmTC_a8058.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_a8058.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j46d6n\\Debug\\".
+          Creating directory "cmTC_a8058.dir\\Debug\\cmTC_a8058.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_a8058.dir\\Debug\\cmTC_a8058.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_a8058.dir\\Debug\\cmTC_a8058.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_a8058.dir\\Debug\\\\" /Fd"cmTC_a8058.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35215 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /GS /fp:precise /GR /Fo"cmTC_a8058.dir\\Debug\\\\" /Fd"cmTC_a8058.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TP /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j46d6n\\Debug\\cmTC_a8058.exe" /INCREMENTAL /ILK:"cmTC_a8058.dir\\Debug\\cmTC_a8058.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-j46d6n/Debug/cmTC_a8058.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-j46d6n/Debug/cmTC_a8058.lib" /MACHINE:X64  /machine:x64 cmTC_a8058.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_a8058.vcxproj -> C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j46d6n\\Debug\\cmTC_a8058.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_a8058.dir\\Debug\\cmTC_a8058.tlog\\unsuccessfulbuild".
+          Touching "cmTC_a8058.dir\\Debug\\cmTC_a8058.tlog\\cmTC_a8058.lastbuildstate".
+        Done Building Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-j46d6n\\cmTC_a8058.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.85
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'CXX': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:5 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35215.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:462 (find_file)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:500 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/"
+    found: "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/TextProcessorDemo"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/TextProcessorDemo"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      MSBuild version 17.14.19+164abd434 for .NET Framework
+      Build started 8/24/2025 3:50:00 PM.
+      
+      Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.vcxproj" on node 1 (default targets).
+      PrepareForBuild:
+        Creating directory "Debug\\".
+        Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+        Creating directory "Debug\\CompilerIdC.tlog\\".
+      InitializeBuildStatus:
+        Creating "Debug\\CompilerIdC.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+        Touching "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+      ClCompile:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        Deleting file "Debug\\CompilerIdC.tlog\\unsuccessfulbuild".
+        Touching "Debug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate".
+      Done Building Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\4.1.0\\CompilerIdC\\CompilerIdC.vcxproj" (default targets).
+      
+      Build succeeded.
+          0 Warning(s)
+          0 Error(s)
+      
+      Time Elapsed 00:00:01.83
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/4.1.0/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:65 (__resolve_tool_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCCompiler.cmake:200 (include)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/nodejs/"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "C:/Program Files/Git/cmd/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/"
+      - "C:/Program Files/Meld/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Dell/.console-ninja/.bin/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Dell/AppData/Roaming/npm/"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "C:/Users/Dell/.dotnet/tools/"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "C:/Program Files/CMake/bin/"
+      - "C:/Program Files/CMake/sbin/"
+      - "C:/Program Files/CMake/"
+      - "C:/Program Files (x86)/TextProcessorDemo/bin/"
+      - "C:/Program Files (x86)/TextProcessorDemo/sbin/"
+      - "C:/Program Files (x86)/TextProcessorDemo/"
+    searched_directories:
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/nodejs/lld-link.com"
+      - "C:/Program Files/nodejs/lld-link.exe"
+      - "C:/Program Files/nodejs/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/Tools/Binn/lld-link"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link.com"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link.exe"
+      - "C:/Program Files/Microsoft SQL Server/160/DTS/Binn/lld-link"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link.com"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link.exe"
+      - "C:/Program Files (x86)/Microsoft SQL Server/160/DTS/Binn/lld-link"
+      - "C:/Program Files/Meld/lld-link.com"
+      - "C:/Program Files/Meld/lld-link.exe"
+      - "C:/Program Files/Meld/lld-link"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/lld-link.com"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/lld-link.exe"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X64/lld-link"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/lld-link.com"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/lld-link.exe"
+      - "C:/Program Files (x86)/Pulse Secure/VC142.CRT/X86/lld-link"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/lld-link.com"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/lld-link.exe"
+      - "C:/Program Files (x86)/Common Files/Pulse Secure/TNC Client Plugin/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/Dell/.console-ninja/.bin/lld-link.com"
+      - "C:/Users/Dell/.console-ninja/.bin/lld-link.exe"
+      - "C:/Users/Dell/.console-ninja/.bin/lld-link"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Dell/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Dell/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Dell/AppData/Roaming/npm/lld-link"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Microsoft VS Code/bin/lld-link"
+      - "C:/Users/Dell/.dotnet/tools/lld-link.com"
+      - "C:/Users/Dell/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Dell/.dotnet/tools/lld-link"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.com"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link.exe"
+      - "C:/Users/Dell/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/lld-link"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/lld-link.com"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/lld-link.exe"
+      - "C:/Program Files/JetBrains/PyCharm Community Edition 2025.1.1/bin/lld-link"
+      - "C:/Program Files/bin/lld-link.com"
+      - "C:/Program Files/bin/lld-link.exe"
+      - "C:/Program Files/bin/lld-link"
+      - "C:/Program Files/sbin/lld-link.com"
+      - "C:/Program Files/sbin/lld-link.exe"
+      - "C:/Program Files/sbin/lld-link"
+      - "C:/Program Files/lld-link.com"
+      - "C:/Program Files/lld-link.exe"
+      - "C:/Program Files/lld-link"
+      - "C:/Program Files (x86)/bin/lld-link.com"
+      - "C:/Program Files (x86)/bin/lld-link.exe"
+      - "C:/Program Files (x86)/bin/lld-link"
+      - "C:/Program Files (x86)/sbin/lld-link.com"
+      - "C:/Program Files (x86)/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/sbin/lld-link"
+      - "C:/Program Files (x86)/lld-link.com"
+      - "C:/Program Files (x86)/lld-link.exe"
+      - "C:/Program Files (x86)/lld-link"
+      - "C:/Program Files/CMake/bin/lld-link.com"
+      - "C:/Program Files/CMake/bin/lld-link.exe"
+      - "C:/Program Files/CMake/bin/lld-link"
+      - "C:/Program Files/CMake/sbin/lld-link.com"
+      - "C:/Program Files/CMake/sbin/lld-link.exe"
+      - "C:/Program Files/CMake/sbin/lld-link"
+      - "C:/Program Files/CMake/lld-link.com"
+      - "C:/Program Files/CMake/lld-link.exe"
+      - "C:/Program Files/CMake/lld-link"
+      - "C:/Program Files (x86)/TextProcessorDemo/bin/lld-link.com"
+      - "C:/Program Files (x86)/TextProcessorDemo/bin/lld-link.exe"
+      - "C:/Program Files (x86)/TextProcessorDemo/bin/lld-link"
+      - "C:/Program Files (x86)/TextProcessorDemo/sbin/lld-link.com"
+      - "C:/Program Files (x86)/TextProcessorDemo/sbin/lld-link.exe"
+      - "C:/Program Files (x86)/TextProcessorDemo/sbin/lld-link"
+      - "C:/Program Files (x86)/TextProcessorDemo/lld-link.com"
+      - "C:/Program Files (x86)/TextProcessorDemo/lld-link.exe"
+      - "C:/Program Files (x86)/TextProcessorDemo/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/TextProcessorDemo"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/TextProcessorDemo"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:83 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-0gem5d"
+      binary: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-0gem5d"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-0gem5d'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_62eb1.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.19+164abd434 for .NET Framework
+        Build started 8/24/2025 3:50:03 PM.
+        
+        Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0gem5d\\cmTC_62eb1.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_62eb1.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0gem5d\\Debug\\".
+          Creating directory "cmTC_62eb1.dir\\Debug\\cmTC_62eb1.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_62eb1.dir\\Debug\\cmTC_62eb1.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_62eb1.dir\\Debug\\cmTC_62eb1.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_62eb1.dir\\Debug\\\\" /Fd"cmTC_62eb1.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35215 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_62eb1.dir\\Debug\\\\" /Fd"cmTC_62eb1.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\Program Files\\CMake\\share\\cmake-4.1\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0gem5d\\Debug\\cmTC_62eb1.exe" /INCREMENTAL /ILK:"cmTC_62eb1.dir\\Debug\\cmTC_62eb1.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-0gem5d/Debug/cmTC_62eb1.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-0gem5d/Debug/cmTC_62eb1.lib" /MACHINE:X64  /machine:x64 cmTC_62eb1.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_62eb1.vcxproj -> C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0gem5d\\Debug\\cmTC_62eb1.exe
+        FinalizeBuildStatus:
+          Deleting file "cmTC_62eb1.dir\\Debug\\cmTC_62eb1.tlog\\unsuccessfulbuild".
+          Touching "cmTC_62eb1.dir\\Debug\\cmTC_62eb1.tlog\\cmTC_62eb1.lastbuildstate".
+        Done Building Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-0gem5d\\cmTC_62eb1.vcxproj" (default targets).
+        
+        Build succeeded.
+            0 Warning(s)
+            0 Error(s)
+        
+        Time Elapsed 00:00:01.67
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:253 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|")?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        linker tool for 'C': C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CMakeDetermineLinkerId.cmake:36 (message)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeDetermineCompilerABI.cmake:299 (cmake_determine_linker_id)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "build/_deps/googletest-src/CMakeLists.txt:6 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35215.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython/Support.cmake:2173 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython3.cmake:656 (include)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:250 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:81 (include)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.14"
+      - "python3"
+      - "python"
+      - "ipy3.14"
+      - "ipy3"
+      - "ipy64"
+      - "ipy32"
+      - "ipy"
+      - "ipy.exe"
+    candidate_directories:
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "/REGISTRY-NOTFOUND/Scripts/"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/"
+      - "/REGISTRY-NOTFOUND/net45/"
+      - "/REGISTRY-NOTFOUND/net40/"
+      - "/REGISTRY-NOTFOUND/"
+    searched_directories:
+      - "/REGISTRY-NOTFOUND/bin/python3.14.com"
+      - "/REGISTRY-NOTFOUND/bin/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/bin/python3.14"
+      - "/REGISTRY-NOTFOUND/bin/python3.com"
+      - "/REGISTRY-NOTFOUND/bin/python3.exe"
+      - "/REGISTRY-NOTFOUND/bin/python3"
+      - "/REGISTRY-NOTFOUND/bin/python.com"
+      - "/REGISTRY-NOTFOUND/bin/python.exe"
+      - "/REGISTRY-NOTFOUND/bin/python"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.14"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy3"
+      - "/REGISTRY-NOTFOUND/bin/ipy64.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy64"
+      - "/REGISTRY-NOTFOUND/bin/ipy32.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy32"
+      - "/REGISTRY-NOTFOUND/bin/ipy.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.14.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.14"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3"
+      - "/REGISTRY-NOTFOUND/Scripts/python.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.14"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.14.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.14"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python3"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/python"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.14"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy3"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy64.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy64"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy32.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy32"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.14/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3.14.com"
+      - "/REGISTRY-NOTFOUND/net45/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3.14"
+      - "/REGISTRY-NOTFOUND/net45/python3.com"
+      - "/REGISTRY-NOTFOUND/net45/python3.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3"
+      - "/REGISTRY-NOTFOUND/net45/python.com"
+      - "/REGISTRY-NOTFOUND/net45/python.exe"
+      - "/REGISTRY-NOTFOUND/net45/python"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.14"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy3"
+      - "/REGISTRY-NOTFOUND/net45/ipy64.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy64"
+      - "/REGISTRY-NOTFOUND/net45/ipy32.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy32"
+      - "/REGISTRY-NOTFOUND/net45/ipy.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3.14.com"
+      - "/REGISTRY-NOTFOUND/net40/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3.14"
+      - "/REGISTRY-NOTFOUND/net40/python3.com"
+      - "/REGISTRY-NOTFOUND/net40/python3.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3"
+      - "/REGISTRY-NOTFOUND/net40/python.com"
+      - "/REGISTRY-NOTFOUND/net40/python.exe"
+      - "/REGISTRY-NOTFOUND/net40/python"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.14"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy3"
+      - "/REGISTRY-NOTFOUND/net40/ipy64.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy64"
+      - "/REGISTRY-NOTFOUND/net40/ipy32.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy32"
+      - "/REGISTRY-NOTFOUND/net40/ipy.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe"
+      - "/REGISTRY-NOTFOUND/python3.14.com"
+      - "/REGISTRY-NOTFOUND/python3.14.exe"
+      - "/REGISTRY-NOTFOUND/python3.14"
+      - "/REGISTRY-NOTFOUND/python3.com"
+      - "/REGISTRY-NOTFOUND/python3.exe"
+      - "/REGISTRY-NOTFOUND/python3"
+      - "/REGISTRY-NOTFOUND/python.com"
+      - "/REGISTRY-NOTFOUND/python.exe"
+      - "/REGISTRY-NOTFOUND/python"
+      - "/REGISTRY-NOTFOUND/ipy3.14.com"
+      - "/REGISTRY-NOTFOUND/ipy3.14.exe"
+      - "/REGISTRY-NOTFOUND/ipy3.14"
+      - "/REGISTRY-NOTFOUND/ipy3.com"
+      - "/REGISTRY-NOTFOUND/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/ipy3"
+      - "/REGISTRY-NOTFOUND/ipy64.com"
+      - "/REGISTRY-NOTFOUND/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/ipy64"
+      - "/REGISTRY-NOTFOUND/ipy32.com"
+      - "/REGISTRY-NOTFOUND/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/ipy32"
+      - "/REGISTRY-NOTFOUND/ipy.com"
+      - "/REGISTRY-NOTFOUND/ipy.exe"
+      - "/REGISTRY-NOTFOUND/ipy"
+      - "/REGISTRY-NOTFOUND/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/ipy.exe"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/TextProcessorDemo"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/TextProcessorDemo"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython/Support.cmake:2173 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython3.cmake:656 (include)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:250 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:81 (include)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: false
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.13"
+      - "python3"
+      - "python"
+      - "ipy3.13"
+      - "ipy3"
+      - "ipy64"
+      - "ipy32"
+      - "ipy"
+      - "ipy.exe"
+    candidate_directories:
+      - "/REGISTRY-NOTFOUND/bin/"
+      - "/REGISTRY-NOTFOUND/Scripts/"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/"
+      - "/REGISTRY-NOTFOUND/net45/"
+      - "/REGISTRY-NOTFOUND/net40/"
+      - "/REGISTRY-NOTFOUND/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/"
+    searched_directories:
+      - "/REGISTRY-NOTFOUND/bin/python3.13.com"
+      - "/REGISTRY-NOTFOUND/bin/python3.13.exe"
+      - "/REGISTRY-NOTFOUND/bin/python3.13"
+      - "/REGISTRY-NOTFOUND/bin/python3.com"
+      - "/REGISTRY-NOTFOUND/bin/python3.exe"
+      - "/REGISTRY-NOTFOUND/bin/python3"
+      - "/REGISTRY-NOTFOUND/bin/python.com"
+      - "/REGISTRY-NOTFOUND/bin/python.exe"
+      - "/REGISTRY-NOTFOUND/bin/python"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.13.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.13.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.13"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy3"
+      - "/REGISTRY-NOTFOUND/bin/ipy64.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy64"
+      - "/REGISTRY-NOTFOUND/bin/ipy32.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy32"
+      - "/REGISTRY-NOTFOUND/bin/ipy.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe"
+      - "/REGISTRY-NOTFOUND/bin/ipy"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/bin/ipy.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.13.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.13.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.13"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python3.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python3"
+      - "/REGISTRY-NOTFOUND/Scripts/python.com"
+      - "/REGISTRY-NOTFOUND/Scripts/python.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/python"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.13.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.13.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.13"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy3"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy64"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy32"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/Scripts/ipy.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/python3.13.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/python3.13.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/python3.13"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/python3.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/python3.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/python3"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/python.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/python.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/python"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy3.13.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy3.13.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy3.13"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy3.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy3"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy64.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy64"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy32.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy32"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy.exe"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/share/ironpython3.13/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3.13.com"
+      - "/REGISTRY-NOTFOUND/net45/python3.13.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3.13"
+      - "/REGISTRY-NOTFOUND/net45/python3.com"
+      - "/REGISTRY-NOTFOUND/net45/python3.exe"
+      - "/REGISTRY-NOTFOUND/net45/python3"
+      - "/REGISTRY-NOTFOUND/net45/python.com"
+      - "/REGISTRY-NOTFOUND/net45/python.exe"
+      - "/REGISTRY-NOTFOUND/net45/python"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.13.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.13.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.13"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy3"
+      - "/REGISTRY-NOTFOUND/net45/ipy64.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy64"
+      - "/REGISTRY-NOTFOUND/net45/ipy32.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy32"
+      - "/REGISTRY-NOTFOUND/net45/ipy.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net45/ipy"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/net45/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3.13.com"
+      - "/REGISTRY-NOTFOUND/net40/python3.13.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3.13"
+      - "/REGISTRY-NOTFOUND/net40/python3.com"
+      - "/REGISTRY-NOTFOUND/net40/python3.exe"
+      - "/REGISTRY-NOTFOUND/net40/python3"
+      - "/REGISTRY-NOTFOUND/net40/python.com"
+      - "/REGISTRY-NOTFOUND/net40/python.exe"
+      - "/REGISTRY-NOTFOUND/net40/python"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.13.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.13.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.13"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy3"
+      - "/REGISTRY-NOTFOUND/net40/ipy64.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy64"
+      - "/REGISTRY-NOTFOUND/net40/ipy32.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy32"
+      - "/REGISTRY-NOTFOUND/net40/ipy.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe"
+      - "/REGISTRY-NOTFOUND/net40/ipy"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/net40/ipy.exe"
+      - "/REGISTRY-NOTFOUND/python3.13.com"
+      - "/REGISTRY-NOTFOUND/python3.13.exe"
+      - "/REGISTRY-NOTFOUND/python3.13"
+      - "/REGISTRY-NOTFOUND/python3.com"
+      - "/REGISTRY-NOTFOUND/python3.exe"
+      - "/REGISTRY-NOTFOUND/python3"
+      - "/REGISTRY-NOTFOUND/python.com"
+      - "/REGISTRY-NOTFOUND/python.exe"
+      - "/REGISTRY-NOTFOUND/python"
+      - "/REGISTRY-NOTFOUND/ipy3.13.com"
+      - "/REGISTRY-NOTFOUND/ipy3.13.exe"
+      - "/REGISTRY-NOTFOUND/ipy3.13"
+      - "/REGISTRY-NOTFOUND/ipy3.com"
+      - "/REGISTRY-NOTFOUND/ipy3.exe"
+      - "/REGISTRY-NOTFOUND/ipy3"
+      - "/REGISTRY-NOTFOUND/ipy64.com"
+      - "/REGISTRY-NOTFOUND/ipy64.exe"
+      - "/REGISTRY-NOTFOUND/ipy64"
+      - "/REGISTRY-NOTFOUND/ipy32.com"
+      - "/REGISTRY-NOTFOUND/ipy32.exe"
+      - "/REGISTRY-NOTFOUND/ipy32"
+      - "/REGISTRY-NOTFOUND/ipy.com"
+      - "/REGISTRY-NOTFOUND/ipy.exe"
+      - "/REGISTRY-NOTFOUND/ipy"
+      - "/REGISTRY-NOTFOUND/ipy.exe.com"
+      - "/REGISTRY-NOTFOUND/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/python3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/python3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/python3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/python3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/python3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/python3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/python.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/python.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/python"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy64.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy64.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy64"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy32.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy32.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy32"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy.exe.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/bin/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/python3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/python3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/python3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/python3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/python3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/python3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/python.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/python.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/python"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy64.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy64.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy64"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy32.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy32.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy32"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy.exe.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/Scripts/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/python3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/python3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/python3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/python3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/python3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/python3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/python.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/python.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/python"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy64.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy64.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy64"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy32.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy32.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy32"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy.exe.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/share/ironpython3.13/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/python3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/python3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/python3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/python3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/python3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/python3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/python.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/python.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/python"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy64.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy64.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy64"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy32.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy32.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy32"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy.exe.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net45/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/python3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/python3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/python3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/python3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/python3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/python3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/python.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/python.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/python"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy64.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy64.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy64"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy32.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy32.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy32"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy.exe.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/net40/ipy.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3.13.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3.13.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3.13"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.com"
+    found: "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/TextProcessorDemo"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/TextProcessorDemo"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython/Support.cmake:2430 (find_program)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindPython3.cmake:656 (include)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:250 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:81 (include)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE_DEBUG"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.13_d"
+      - "python3_d"
+      - "python_d"
+    candidate_directories:
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/"
+    searched_directories:
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3.13_d.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3.13_d.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3.13_d"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3_d.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3_d.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python3_d"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python_d.com"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python_d.exe"
+      - "C:/Users/Dell/AppData/Local/Programs/Python/Python313/python_d"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\nodejs\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\"
+        - "C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files (x86)\\Microsoft SQL Server\\160\\DTS\\Binn\\"
+        - "C:\\Program Files\\Meld\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X64\\"
+        - "C:\\Program Files (x86)\\Pulse Secure\\VC142.CRT\\X86\\"
+        - "C:\\Program Files (x86)\\Common Files\\Pulse Secure\\TNC Client Plugin\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Dell\\.console-ninja\\.bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Dell\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe"
+        - "C:\\Users\\Dell\\.dotnet\\tools"
+        - "C:\\Users\\Dell\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Program Files\\JetBrains\\PyCharm Community Edition 2025.1.1\\bin"
+        - "C:\\Users\\Dell\\AppData\\Local\\Programs\\Python\\Python313\\python.exe"
+        - "C:\\Program Files\\CMake\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/TextProcessorDemo"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "C:/Program Files/CMake"
+        - "C:/Program Files (x86)/TextProcessorDemo"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:97 (check_c_source_compiles)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:163 (_threads_check_libc)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-lctddd"
+      binary: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-lctddd"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-lctddd'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_67873.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.19+164abd434 for .NET Framework
+        Build started 8/24/2025 3:50:06 PM.
+        
+        Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\cmTC_67873.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_67873.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\Debug\\".
+          Creating directory "cmTC_67873.dir\\Debug\\cmTC_67873.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_67873.dir\\Debug\\cmTC_67873.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_67873.dir\\Debug\\cmTC_67873.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_67873.dir\\Debug\\\\" /Fd"cmTC_67873.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\src.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35215 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_67873.dir\\Debug\\\\" /Fd"cmTC_67873.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\src.c"
+          src.c
+        C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\cmTC_67873.vcxproj]
+        Done Building Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\cmTC_67873.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\cmTC_67873.vcxproj" (default target) (1) ->
+        (ClCompile target) -> 
+          C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\src.c(1,10): error C1083: Cannot open include file: 'pthread.h': No such file or directory [C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-lctddd\\cmTC_67873.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:02.05
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:112 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:175 (_threads_check_lib)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-i0wz3w"
+      binary: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-i0wz3w"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-i0wz3w'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_16f00.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.19+164abd434 for .NET Framework
+        Build started 8/24/2025 3:50:09 PM.
+        
+        Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0wz3w\\cmTC_16f00.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_16f00.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0wz3w\\Debug\\".
+          Creating directory "cmTC_16f00.dir\\Debug\\cmTC_16f00.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_16f00.dir\\Debug\\cmTC_16f00.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_16f00.dir\\Debug\\cmTC_16f00.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_16f00.dir\\Debug\\\\" /Fd"cmTC_16f00.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0wz3w\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35215 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_16f00.dir\\Debug\\\\" /Fd"cmTC_16f00.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0wz3w\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0wz3w\\Debug\\cmTC_16f00.exe" /INCREMENTAL /ILK:"cmTC_16f00.dir\\Debug\\cmTC_16f00.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-i0wz3w/Debug/cmTC_16f00.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-i0wz3w/Debug/cmTC_16f00.lib" /MACHINE:X64  /machine:x64 cmTC_16f00.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0wz3w\\cmTC_16f00.vcxproj]
+        Done Building Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0wz3w\\cmTC_16f00.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0wz3w\\cmTC_16f00.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthreads.lib' [C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-i0wz3w\\cmTC_16f00.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:01.85
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/CheckLibraryExists.cmake:154 (try_compile)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:112 (check_library_exists)"
+      - "C:/Program Files/CMake/share/cmake-4.1/Modules/FindThreads.cmake:176 (_threads_check_lib)"
+      - "build/_deps/googletest-src/googletest/cmake/internal_utils.cmake:66 (find_package)"
+      - "build/_deps/googletest-src/googletest/CMakeLists.txt:83 (config_compiler_and_linker)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-p72b1u"
+      binary: "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-p72b1u"
+    cmakeVariables:
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS /W3"
+      CMAKE_C_FLAGS_DEBUG: "/MDd /Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-p72b1u'
+        
+        Run Build Command(s): "C:/Program Files (x86)/Microsoft Visual Studio/2022/BuildTools/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_4fbf4.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        MSBuild version 17.14.19+164abd434 for .NET Framework
+        Build started 8/24/2025 3:50:12 PM.
+        
+        Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-p72b1u\\cmTC_4fbf4.vcxproj" on node 1 (default targets).
+        PrepareForBuild:
+          Creating directory "cmTC_4fbf4.dir\\Debug\\".
+          Structured output is enabled. The formatting of compiler diagnostics will reflect the error hierarchy. See https://aka.ms/cpp/structured-output for more details.
+          Creating directory "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-p72b1u\\Debug\\".
+          Creating directory "cmTC_4fbf4.dir\\Debug\\cmTC_4fbf4.tlog\\".
+        InitializeBuildStatus:
+          Creating "cmTC_4fbf4.dir\\Debug\\cmTC_4fbf4.tlog\\unsuccessfulbuild" because "AlwaysCreate" was specified.
+          Touching "cmTC_4fbf4.dir\\Debug\\cmTC_4fbf4.tlog\\unsuccessfulbuild".
+        ClCompile:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_4fbf4.dir\\Debug\\\\" /Fd"cmTC_4fbf4.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-p72b1u\\CheckFunctionExists.c"
+          Microsoft (R) C/C++ Optimizing Compiler Version 19.44.35215 for x64
+          Copyright (C) Microsoft Corporation.  All rights reserved.
+          cl /c /Zi /W3 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /GS /fp:precise /Fo"cmTC_4fbf4.dir\\Debug\\\\" /Fd"cmTC_4fbf4.dir\\Debug\\vc143.pdb" /external:W3 /Gd /TC /errorReport:queue "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-p72b1u\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-p72b1u\\Debug\\cmTC_4fbf4.exe" /INCREMENTAL /ILK:"cmTC_4fbf4.dir\\Debug\\cmTC_4fbf4.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-p72b1u/Debug/cmTC_4fbf4.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"C:/projects/Tabnine/tabnine/tabnine_demo_project/build/CMakeFiles/CMakeScratch/TryCompile-p72b1u/Debug/cmTC_4fbf4.lib" /MACHINE:X64  /machine:x64 cmTC_4fbf4.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-p72b1u\\cmTC_4fbf4.vcxproj]
+        Done Building Project "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-p72b1u\\cmTC_4fbf4.vcxproj" (default targets) -- FAILED.
+        
+        Build FAILED.
+        
+        "C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-p72b1u\\cmTC_4fbf4.vcxproj" (default target) (1) ->
+        (Link target) -> 
+          LINK : fatal error LNK1104: cannot open file 'pthread.lib' [C:\\projects\\Tabnine\\tabnine\\tabnine_demo_project\\build\\CMakeFiles\\CMakeScratch\\TryCompile-p72b1u\\cmTC_4fbf4.vcxproj]
+        
+            0 Warning(s)
+            1 Error(s)
+        
+        Time Elapsed 00:00:02.27
+        
+      exitCode: 1
+...

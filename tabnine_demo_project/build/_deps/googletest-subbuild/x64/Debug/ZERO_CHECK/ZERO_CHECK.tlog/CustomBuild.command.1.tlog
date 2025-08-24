@@ -1,0 +1,10 @@
+^C:\PROJECTS\TABNINE\TABNINE\TABNINE_DEMO_PROJECT\BUILD\_DEPS\GOOGLETEST-SUBBUILD\CMAKEFILES\D6DCB3A942892B92C2BF985B23106E71\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild -BC:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/googletest-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

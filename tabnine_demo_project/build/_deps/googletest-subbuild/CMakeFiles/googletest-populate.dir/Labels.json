@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/googletest-populate"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/d6dcb3a942892b92c2bf985b23106e71/googletest-populate.rule"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/9a6868ad591e87a1ecab2dbaad2e368c/googletest-populate-complete.rule"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/dc1f4df95a3deb3ec647a9130da5a6bd/googletest-populate-build.rule"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/dc1f4df95a3deb3ec647a9130da5a6bd/googletest-populate-configure.rule"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/dc1f4df95a3deb3ec647a9130da5a6bd/googletest-populate-download.rule"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/dc1f4df95a3deb3ec647a9130da5a6bd/googletest-populate-install.rule"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/dc1f4df95a3deb3ec647a9130da5a6bd/googletest-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/dc1f4df95a3deb3ec647a9130da5a6bd/googletest-populate-patch.rule"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/dc1f4df95a3deb3ec647a9130da5a6bd/googletest-populate-test.rule"
+		},
+		{
+			"file" : "C:/projects/Tabnine/tabnine/tabnine_demo_project/build/_deps/googletest-subbuild/CMakeFiles/dc1f4df95a3deb3ec647a9130da5a6bd/googletest-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"googletest-populate"
+		],
+		"name" : "googletest-populate"
+	}
+}
